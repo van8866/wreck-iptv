@@ -278,7 +278,7 @@ http://39.134.65.106/PLTV/88888888/224/3221225715/1.m3u8?
 http://39.134.65.106/PLTV/88888888/224/3221225713/1.m3u8?
 #EXTINF:-1 group-title="求索",行星地球
 http://zzy789.xyz/douyu1.php?id=454867
-EXTINF:-1 group-title="历年春晚",春晚1983
+#EXTINF:-1 group-title="历年春晚",春晚1983
 https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5MTRfNDAzMDAxOTlfNjYyNzMxNjcwMjBfMF8z_b_Beb3bda599f76c60c463c433ca7460153.mp4
 #EXTINF:-1 group-title="历年春晚",春晚1984
 https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5NTRfNDAzMDAxOTlfNjYyNzMyMzg3MTRfMF8z_b_B192356dadbc90d207ba16964d4c2914c.mp4
