@@ -66,7 +66,7 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226953/1.m3u8
 #EXTINF:-1  tvg-name="女性时尚" tvg-logo="https://iptv.love88.de5.net/logo/女性时尚.png"  group-title="央视",女性时尚
 http://47.97.252.137:8088/daili/nxss.m3u8?line=0
 #EXTINF:-1  tvg-name="怀旧剧场" tvg-logo="https://iptv.love88.de5.net/logo/怀旧剧场.png"  group-title="央视",怀旧剧场
-http://111.61.236.247:9081/hls/67/index.m3u8
+http://120.76.248.139/live/bfgd/4200000224.m3u8
 #EXTINF:-1  tvg-name="文化精品" tvg-logo="https://iptv.love88.de5.net/logo/文化精品.png"  group-title="央视",文化精品
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226981/1.m3u8
 #EXTINF:-1  tvg-name="卫生健康" tvg-logo="https://iptv.love88.de5.net/logo/卫生健康.png"  group-title="央视",卫生健康
