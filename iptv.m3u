@@ -76,12 +76,11 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226987/1.m3u8
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://iptv.love88.de5.net/logo/老故事.png"  group-title="央视",老故事
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226236/1.m3u8
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://iptv.love88.de5.net/logo/发现之旅.png"  group-title="央视",发现之旅
-http://198.204.228.26/live/fxzl.m3u8
+http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226235/1.m3u8
 #EXTINF:-1  tvg-name="生态环境" tvg-logo="https://tb.zbds.top/logo/生态环境.png"  group-title="央视",生态环境
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226243/1.m3u8
 #EXTINF:-1 tvg-name="风云剧场" tvg-logo="https://iptv.love88.de5.net/logo/风云剧场.png" group-title="央视",风云剧场
 http://173.208.212.130:8181/720p/fyjc.m3u8
-http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226235/1.m3u8
 #EXTINF:-1  tvg-name="CETV1" tvg-logo="https://iptv.love88.de5.net/logo/CETV1.png"  group-title="央视",CETV1
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225753/1.m3u8
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://iptv.love88.de5.net/logo/CETV2.png"  group-title="央视",CETV2
