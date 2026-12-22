@@ -179,17 +179,11 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/1.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/1.m3u8
 #EXTINF:-1  tvg-name="CHC" tvg-logo="https://iptv.love88.de5.net/logo/CHC动作电影.png"  group-title="CHC",动作电影
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/1.m3u8
-#EXTINF:-1  tvg-name="凤凰中文A" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视中文台.png"  group-title="香港",凤凰卫视中文台A
-http://31.43.191.125:8080/restream/restream/34629
-#EXTINF:-1  tvg-name="凤凰中文B" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视中文台.png"  group-title="香港",凤凰卫视中文台B
+#EXTINF:-1  tvg-name="凤凰卫视中文台" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视中文台.png"  group-title="香港",凤凰卫视中文台
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
-#EXTINF:-1  tvg-name="凤凰资讯A" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视资讯台.png"  group-title="香港",凤凰卫视资讯台A
-http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-#EXTINF:-1  tvg-name="凤凰资讯B" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视资讯台.png"  group-title="香港",凤凰卫视资讯台B
+#EXTINF:-1  tvg-name="凤凰卫视资讯台" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视资讯台.png"  group-title="香港",凤凰卫视资讯台
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
-#EXTINF:-1  tvg-name="凤凰香港A" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视香港台.png"  group-title="香港",凤凰卫视香港台A
-http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-#EXTINF:-1  tvg-name="凤凰香港B" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视香港台.png"  group-title="香港",凤凰卫视香港台B
+#EXTINF:-1  tvg-name="凤凰卫视香港台" tvg-logo="https://iptv.love88.de5.net/logo/凤凰卫视香港台.png"  group-title="香港",凤凰卫视香港台
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
 #EXTINF:-1  tvg-name="新闻资讯" tvg-logo="https://iptv.love88.de5.net/logo/新闻资讯.png"  group-title="陕西",新闻资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/1.m3u8
