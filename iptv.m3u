@@ -75,7 +75,7 @@ http://173.208.212.130:8181/1080p/wsjk.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226987/1.m3u8
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://iptv.love88.de5.net/logo/老故事.png"  group-title="央视",老故事
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226236/1.m3u8
-#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://iptv.love88.de5.net/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png"  group-title="央视",发现之旅
+#EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://iptv.love88.de5.net/logo/发现之旅.png"  group-title="央视",发现之旅
 #EXTINF:-1  tvg-name="生态环境" tvg-logo="https://tb.zbds.top/logo/生态环境.png"  group-title="央视",生态环境
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226243/1.m3u8
 #EXTINF:-1 tvg-name="风云剧场" tvg-logo="https://iptv.love88.de5.net/logo/风云剧场.png" group-title="央视",风云剧场
@@ -89,133 +89,131 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225756/1.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/1.m3u8
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://iptv.love88.de5.net/logo/CETV4.png"  group-title="央视",CETV4
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226225/1.m3u8
-#EXTINF:-1  tvg-name="北京卫视" tvg-logo="https://iptv.love88.de5.net/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",北京卫视
+#EXTINF:-1  tvg-name="北京卫视" tvg-logo="https://iptv.love88.de5.net/logo/北京卫视.png"  group-title="卫视频道",北京卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225796/1.m3u8
-#EXTINF:-1  tvg-name="河北卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",河北卫视
+#EXTINF:-1  tvg-name="河北卫视" tvg-logo="https://iptv.love88.de5.net/logo/河北卫视.png"  group-title="卫视频道",河北卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225750/1.m3u8
-#EXTINF:-1  tvg-name="天津卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",天津卫视
+#EXTINF:-1  tvg-name="天津卫视" tvg-logo="https://iptv.love88.de5.net/logo/天津卫视.png"  group-title="卫视频道",天津卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226204/1.m3u8
-#EXTINF:-1  tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",内蒙古卫视
+#EXTINF:-1  tvg-name="内蒙古卫视" tvg-logo="https://iptv.love88.de5.net/logo/内蒙古卫视.png"  group-title="卫视频道",内蒙古卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225786/1.m3u8
-#EXTINF:-1  tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",黑龙江卫视
+#EXTINF:-1  tvg-name="黑龙江卫视" tvg-logo="https://iptv.love88.de5.net/logo/黑龙江卫视.png"  group-title="卫视频道",黑龙江卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226010/1.m3u8
-#EXTINF:-1  tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",辽宁卫视
+#EXTINF:-1  tvg-name="辽宁卫视" tvg-logo="https://iptv.love88.de5.net/logo/辽宁卫视.png"  group-title="卫视频道",辽宁卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226201/1.m3u8
-#EXTINF:-1  tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",吉林卫视
+#EXTINF:-1  tvg-name="吉林卫视" tvg-logo="https://iptv.love88.de5.net/logo/吉林卫视.png"  group-title="卫视频道",吉林卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225792/1.m3u8
-#EXTINF:-1  tvg-name="山东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",山东卫视
+#EXTINF:-1  tvg-name="山东卫视" tvg-logo="https://iptv.love88.de5.net/logo/山东卫视.png"  group-title="卫视频道",山东卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226209/1.m3u8
-#EXTINF:-1  tvg-name="山西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",山西卫视
+#EXTINF:-1  tvg-name="山西卫视" tvg-logo="https://iptv.love88.de5.net/logo/山西卫视.png"  group-title="卫视频道",山西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225763/1.m3u8
-#EXTINF:-1  tvg-name="河南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",河南卫视
+#EXTINF:-1  tvg-name="河南卫视" tvg-logo="https://iptv.love88.de5.net/logo/河南卫视.png"  group-title="卫视频道",河南卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225767/1.m3u8
-#EXTINF:-1  tvg-name="安徽卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安徽卫视
+#EXTINF:-1  tvg-name="安徽卫视" tvg-logo="https://iptv.love88.de5.net/logo/安徽卫视.png"  group-title="卫视频道",安徽卫视
 http://192.151.150.154/live/ahwshd.m3u8
-#EXTINF:-1  tvg-name="湖北卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",湖北卫视
+#EXTINF:-1  tvg-name="湖北卫视" tvg-logo="https://iptv.love88.de5.net/logo/湖北卫视.png"  group-title="卫视频道",湖北卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226206/1.m3u8
-#EXTINF:-1  tvg-name="湖南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",湖南卫视
+#EXTINF:-1  tvg-name="湖南卫视" tvg-logo="https://iptv.love88.de5.net/logo/湖南卫视.png"  group-title="卫视频道",湖南卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225799/1.m3u8
-#EXTINF:-1  tvg-name="江西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",江西卫视
+#EXTINF:-1  tvg-name="江西卫视" tvg-logo="https://iptv.love88.de5.net/logo/江西卫视.png"  group-title="卫视频道",江西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225764/1.m3u8
-#EXTINF:-1  tvg-name="江苏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",江苏卫视
+#EXTINF:-1  tvg-name="江苏卫视" tvg-logo="https://iptv.love88.de5.net/logo/江苏卫视.png"  group-title="卫视频道",江苏卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225800/1.m3u8
-#EXTINF:-1  tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",浙江卫视
+#EXTINF:-1  tvg-name="浙江卫视" tvg-logo="https://iptv.love88.de5.net/logo/浙江卫视.png"  group-title="卫视频道",浙江卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225798/1.m3u8
-#EXTINF:-1  tvg-name="东方卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",东方卫视
+#EXTINF:-1  tvg-name="东方卫视" tvg-logo="https://iptv.love88.de5.net/logo/东方卫视.png"  group-title="卫视频道",东方卫视
 http://198.204.228.26/live/dfwshd.m3u8
-#EXTINF:-1  tvg-name="广东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",广东卫视
+#EXTINF:-1  tvg-name="广东卫视" tvg-logo="https://iptv.love88.de5.net/logo/广东卫视.png"  group-title="卫视频道",广东卫视
 http://119.123.78.80:8086/hls/44/index.m3u8
-#EXTINF:-1  tvg-name="广西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",广西卫视
+#EXTINF:-1  tvg-name="广西卫视" tvg-logo="https://iptv.love88.de5.net/logo/广西卫视.png"  group-title="卫视频道",广西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225770/1.m3u8
-#EXTINF:-1  tvg-name="贵州卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",贵州卫视
+#EXTINF:-1  tvg-name="贵州卫视" tvg-logo="https://iptv.love88.de5.net/logo/贵州卫视.png"  group-title="卫视频道",贵州卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225793/1.m3u8
-#EXTINF:-1  tvg-name="云南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",云南卫视
+#EXTINF:-1  tvg-name="云南卫视" tvg-logo="https://iptv.love88.de5.net/logo/云南卫视.png"  group-title="卫视频道",云南卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225751/1.m3u8
-#EXTINF:-1  tvg-name="西藏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",西藏卫视
+#EXTINF:-1  tvg-name="西藏卫视" tvg-logo="https://iptv.love88.de5.net/logo/西藏卫视.png"  group-title="卫视频道",西藏卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226212/1.m3u8
-#EXTINF:-1  tvg-name="新疆卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",新疆卫视
+#EXTINF:-1  tvg-name="新疆卫视" tvg-logo="https://iptv.love88.de5.net/logo/新疆卫视.png"  group-title="卫视频道",新疆卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225747/1.m3u8
-#EXTINF:-1  tvg-name="兵团卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",兵团卫视
+#EXTINF:-1  tvg-name="兵团卫视" tvg-logo="https://iptv.love88.de5.net/logo/兵团卫视.png"  group-title="卫视频道",兵团卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226214/1.m3u8
-#EXTINF:-1  tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",甘肃卫视
+#EXTINF:-1  tvg-name="甘肃卫视" tvg-logo="https://iptv.love88.de5.net/logo/甘肃卫视.png"  group-title="卫视频道",甘肃卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225754/1.m3u8
-#EXTINF:-1  tvg-name="宁夏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",宁夏卫视
+#EXTINF:-1  tvg-name="宁夏卫视" tvg-logo="https://iptv.love88.de5.net/logo/宁夏卫视.png"  group-title="卫视频道",宁夏卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225748/1.m3u8
-#EXTINF:-1  tvg-name="四川卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",四川卫视
+#EXTINF:-1  tvg-name="四川卫视" tvg-logo="https://iptv.love88.de5.net/logo/四川卫视.png"  group-title="卫视频道",四川卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225768/1.m3u8
-#EXTINF:-1  tvg-name="重庆卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",重庆卫视
+#EXTINF:-1  tvg-name="重庆卫视" tvg-logo="https://iptv.love88.de5.net/logo/重庆卫视.png"  group-title="卫视频道",重庆卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226202/1.m3u8
-#EXTINF:-1  tvg-name="陕西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",陕西卫视
+#EXTINF:-1  tvg-name="陕西卫视" tvg-logo="https://iptv.love88.de5.net/logo/陕西卫视.png"  group-title="卫视频道",陕西卫视
 http://192.151.150.154/live/snwshd.m3u8
-#EXTINF:-1  tvg-name="东南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",东南卫视
+#EXTINF:-1  tvg-name="东南卫视" tvg-logo="https://iptv.love88.de5.net/logo/东南卫视.png"  group-title="卫视频道",东南卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225766/1.m3u8
-#EXTINF:-1  tvg-name="深圳卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",深圳卫视
+#EXTINF:-1  tvg-name="深圳卫视" tvg-logo="https://iptv.love88.de5.net/logo/深圳卫视.png"  group-title="卫视频道",深圳卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225801/1.m3u8
-#EXTINF:-1  tvg-name="海南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",海南卫视
+#EXTINF:-1  tvg-name="海南卫视" tvg-logo="https://iptv.love88.de5.net/logo/海南卫视.png"  group-title="卫视频道",海南卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225769/1.m3u8
-#EXTINF:-1  tvg-name="青海卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",青海卫视
+#EXTINF:-1  tvg-name="青海卫视" tvg-logo="https://iptv.love88.de5.net/logo/青海卫视.png"  group-title="卫视频道",青海卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225794/1.m3u8
-#EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",康巴卫视
+#EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://iptv.love88.de5.net/logo/康巴卫视.png"  group-title="卫视频道",康巴卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226234/1.m3u8
-#EXTINF:-1  tvg-name="三沙卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",三沙卫视
+#EXTINF:-1  tvg-name="三沙卫视" tvg-logo="https://iptv.love88.de5.net/logo/三沙卫视.png"  group-title="卫视频道",三沙卫视
 http://198.204.228.26/live/ssws.m3u8
-#EXTINF:-1  tvg-name="南方卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",南方卫视
+#EXTINF:-1  tvg-name="南方卫视" tvg-logo="https://iptv.love88.de5.net/logo/南方卫视.png"  group-title="卫视频道",南方卫视
 http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=18
-#EXTINF:-1  tvg-name="延边卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",延边卫视
+#EXTINF:-1  tvg-name="延边卫视" tvg-logo="https://iptv.love88.de5.net/logo/延边卫视.png"  group-title="卫视频道",延边卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226220/1.m3u8
-#EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安多卫视
+#EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://iptv.love88.de5.net/logo/安多卫视.png"  group-title="卫视频道",安多卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226228/1.m3u8
-#EXTINF:-1  tvg-name="厦门卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",厦门卫视
+#EXTINF:-1  tvg-name="厦门卫视" tvg-logo="https://iptv.love88.de5.net/logo/厦门卫视.png"  group-title="卫视频道",厦门卫视
 http://107.150.60.122/live/xmws.m3u8
-#EXTINF:-1  tvg-name="香港卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",香港卫视
+#EXTINF:-1  tvg-name="香港卫视" tvg-logo="https://iptv.love88.de5.net/logo/香港卫视.png"  group-title="卫视频道",香港卫视
 https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
-#EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",农林卫视
+#EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://iptv.love88.de5.net/logo/农林卫视.png"  group-title="卫视频道",农林卫视
 http://173.208.212.130:8181/1080p/snnl.m3u8
-#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",海峡卫视
+#EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://iptv.love88.de5.net/logo/海峡卫视.png"  group-title="卫视频道",海峡卫视
 http://198.204.228.26/live/hxws.m3u8
-#EXTINF:-1  tvg-name="CHC" tvg-logo="https://github.com/fanmingming/live/blob/main/tv/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png"  group-title="CHC",家庭影院
+#EXTINF:-1  tvg-name="CHC" tvg-logo="https://iptv.love88.de5.net/logo/CHC家庭影院.png"  group-title="CHC",家庭影院
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/1.m3u8
-#EXTINF:-1  tvg-name="CHC" tvg-logo="https://github.com/fanmingming/live/blob/main/tv/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png"  group-title="CHC",影迷电影
+#EXTINF:-1  tvg-name="CHC" tvg-logo="https://iptv.love88.de5.net/logo/CHC影迷电影.png"  group-title="CHC",影迷电影
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/1.m3u8
-#EXTINF:-1  tvg-name="CHC" tvg-logo="https://github.com/fanmingming/live/blob/main/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png"  group-title="CHC",动作电影
+#EXTINF:-1  tvg-name="CHC" tvg-logo="https://iptv.love88.de5.net/logo/CHC动作电影.png"  group-title="CHC",动作电影
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/1.m3u8
-#EXTINF:-1 group-title="香港",凤凰中文A
+#EXTINF:-1  tvg-name="凤凰中文A" tvg-logo="https://iptv.love88.de5.net/logo/凤凰中文.png"  group-title="香港",凤凰中文A
 http://31.43.191.125:8080/restream/restream/34629
-#EXTINF:-1 group-title="香港",凤凰中文m3u
+#EXTINF:-1  tvg-name="凤凰中文B" tvg-logo="https://iptv.love88.de5.net/logo/凤凰中文.png"  group-title="香港",凤凰中文B
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
-#EXTINF:-1 group-title="香港",凤凰资讯flv
+#EXTINF:-1  tvg-name="凤凰资讯A" tvg-logo="https://iptv.love88.de5.net/logo/凤凰资讯.png"  group-title="香港",凤凰资讯A
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-#EXTINF:-1 group-title="香港",凤凰资m3u
+#EXTINF:-1  tvg-name="凤凰资讯B" tvg-logo="https://iptv.love88.de5.net/logo/凤凰资讯.png"  group-title="香港",凤凰资讯B
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
-#EXTINF:-1 group-title="香港",凤凰香港fiv
+#EXTINF:-1  tvg-name="凤凰香港A" tvg-logo="https://iptv.love88.de5.net/logo/凤凰香港.png"  group-title="香港",凤凰香港A
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-#EXTINF:-1 group-title="香港",凤凰香港m3u
+#EXTINF:-1  tvg-name="凤凰香港B" tvg-logo="https://iptv.love88.de5.net/logo/凤凰香港.png"  group-title="香港",凤凰香港B
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
-#EXTINF:-1 group-title="陕西",新闻资讯
+#EXTINF:-1  tvg-name="新闻资讯" tvg-logo="https://iptv.love88.de5.net/logo/新闻资讯.png"  group-title="陕西",新闻资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/1.m3u8
-#EXTINF:-1 group-title="陕西",都市青春
+#EXTINF:-1  tvg-name="都市青春" tvg-logo="https://iptv.love88.de5.net/logo/都市青春.png"  group-title="陕西",都市青春
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226358/1.m3u8
-#EXTINF:-1 group-title="陕西",陕西银铃
+#EXTINF:-1  tvg-name="陕西银龄" tvg-logo="https://iptv.love88.de5.net/logo/陕西银龄.png"  group-title="陕西",陕西银龄
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226359/1.m3u8
-#EXTINF:-1 group-title="陕西",陕西秦腔
+#EXTINF:-1  tvg-name="陕西秦腔" tvg-logo="https://iptv.love88.de5.net/logo/陕西秦腔.png"  group-title="陕西",陕西秦腔
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226361/1.m3u8
-#EXTINF:-1 group-title="陕西",体育休闲
+#EXTINF:-1  tvg-name="体育休闲" tvg-logo="https://iptv.love88.de5.net/logo/体育休闲.png"  group-title="陕西",体育休闲
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226363/1.m3u8
-#EXTINF:-1 group-title="陕西",西部电影
+#EXTINF:-1  tvg-name="西部电影" tvg-logo="https://iptv.love88.de5.net/logo/西部电影.png"  group-title="陕西",西部电影
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226364/1.m3u8
-#EXTINF:-1 group-title="陕西",陕西移动
+#EXTINF:-1  tvg-name="陕西移动" tvg-logo="https://iptv.love88.de5.net/logo/陕西移动.png"  group-title="陕西",陕西移动
 http://stream.snrtv.com/sxbc-yd-nqtuCD.m3u8
-#EXTINF:-1 group-title="陕西",农林卫视
-http://stream.snrtv.com/sxbc-nl-noxAER.m3u8
-#EXTINF:-1 group-title="西安",新闻综合
+#EXTINF:-1  tvg-name="新闻综合" tvg-logo="https://iptv.love88.de5.net/logo/新闻综合.png"  group-title="西安",新闻综合
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226366/1.m3u8
-#EXTINF:-1 group-title="西安",都市频道
+#EXTINF:-1  tvg-name="都市频道" tvg-logo="https://iptv.love88.de5.net/logo/都市频道.png"  group-title="西安",都市频道
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226367/1.m3u8
-#EXTINF:-1 group-title="西安",商务资讯
+#EXTINF:-1  tvg-name="商务资讯" tvg-logo="https://iptv.love88.de5.net/logo/商务资讯.png"  group-title="西安",商务资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226368/1.m3u8
-#EXTINF:-1 group-title="西安",影视频道
+#EXTINF:-1  tvg-name="影视频道" tvg-logo="https://iptv.love88.de5.net/logo/影视频道.png"  group-title="西安",影视频道
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226369/1.m3u8
-#EXTINF:-1 group-title="西安",丝路频道
+#EXTINF:-1  tvg-name="丝路频道" tvg-logo="https://iptv.love88.de5.net/logo/丝路频道.png"  group-title="西安",丝路频道
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226370/1.m3u8
 #EXTINF:-1 group-title="鄠邑",鄠邑1
 http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225919/index.m3u8
@@ -243,15 +241,15 @@ https://live.metshop.top/huya/11601966
 http://111.43.126.240:9003/hls/100/index.m3u8
 #EXTINF:-1 group-title="体育",精品体育
 http://111.43.126.240:9003/hls/89/index.m3u8
-#EXTINF:-1  tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png"  group-title="体育",睛彩竞技
+#EXTINF:-1  tvg-name="睛彩竞技" tvg-logo="https://iptv.love88.de5.net/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png"  group-title="体育",睛彩竞技
 http://111.196.133.116:20000/rtp/239.3.1.125:8001
-#EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育",睛彩篮球
+#EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://iptv.love88.de5.net/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育",睛彩篮球
 http://114.254.36.150:8888/rtp/239.3.1.126:8001
-#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育",五星体育
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://iptv.love88.de5.net/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育",五星体育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wxtyhd
-#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育",劲爆体育
+#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://iptv.love88.de5.net/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育",劲爆体育
 http://38.75.136.137:98/gslb/dsdqbv/jbtyhd.m3u8?auth=test20251009
-#EXTINF:-1  tvg-name="广东体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png"  group-title="体育",广东体育
+#EXTINF:-1  tvg-name="广东体育" tvg-logo="https://iptv.love88.de5.net/logo/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png"  group-title="体育",广东体育
 http://167.88.62.43:64013/0.ts
 #EXTINF:-1 group-title="体育",纬来体育
 shturl.cc/nycDDKlrGS4QiWYVFu0yD13eZY7qYeVJCpUEhDrEaeaxELo
