@@ -199,15 +199,15 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226363/1.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226364/1.m3u8
 #EXTINF:-1  tvg-name="陕西移动" tvg-logo="https://iptv.love88.de5.net/logo/陕西移动.png"  group-title="陕西",陕西陕西移动
 http://stream.snrtv.com/sxbc-yd-atuJ23.m3u8
-#EXTINF:-1  tvg-name="新闻综合" tvg-logo="https://iptv.love88.de5.net/logo/新闻综合.png"  group-title="西安",新闻综合
+#EXTINF:-1  tvg-name="新闻综合" tvg-logo="https://iptv.love88.de5.net/logo/西安1.png"  group-title="西安",新闻综合
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226366/1.m3u8
-#EXTINF:-1  tvg-name="都市频道" tvg-logo="https://iptv.love88.de5.net/logo/都市频道.png"  group-title="西安",都市频道
+#EXTINF:-1  tvg-name="都市频道" tvg-logo="https://iptv.love88.de5.net/logo/西安都市频道.png"  group-title="西安",都市频道
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226367/1.m3u8
-#EXTINF:-1  tvg-name="商务资讯" tvg-logo="https://iptv.love88.de5.net/logo/商务资讯.png"  group-title="西安",商务资讯
+#EXTINF:-1  tvg-name="商务资讯" tvg-logo="https://iptv.love88.de5.net/logo/西安商务资讯.png"  group-title="西安",商务资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226368/1.m3u8
-#EXTINF:-1  tvg-name="影视频道" tvg-logo="https://iptv.love88.de5.net/logo/影视频道.png"  group-title="西安",影视频道
+#EXTINF:-1  tvg-name="影视频道" tvg-logo="https://iptv.love88.de5.net/logo/西安影视频道.png"  group-title="西安",影视频道
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226369/1.m3u8
-#EXTINF:-1  tvg-name="丝路频道" tvg-logo="https://iptv.love88.de5.net/logo/丝路频道.png"  group-title="西安",丝路频道
+#EXTINF:-1  tvg-name="丝路频道" tvg-logo="https://iptv.love88.de5.net/logo/西安丝路频道.png"  group-title="西安",丝路频道
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226370/1.m3u8
 #EXTINF:-1 group-title="鄠邑",鄠邑1
 http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225919/index.m3u8
