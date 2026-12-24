@@ -3,3 +3,25 @@
 https://iptv.love88.de5.net/iptv.m3u
 新飞：（AU:qqlive）
 https://free.ottiptv.cc/iptv.m3u?userid=1042253795&sign=f2f7bf90fb3d0fc251f690f7efe74e6e152a13583f0451c9e3d78b66dc66b472befc63a3440d43b76f75a9a9472155348f645c42a9ca7b269aff13a86c0fd76be6e00ade04a335&auth_token=40e49de0ff6956e0e32393df73a67e3c
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+tvbox订阅地址：
+1. 裤佬线路
+https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg
+2. 幸福年年
+http://150.158.52.248/tgyg/bbm.json
+3. 宝盒
+http://宝盒接口.top
+4. 饭太硬
+http://www.饭太硬.net/tv
+5. 饭太硬2线
+http://www.饭太硬.cc/tv
+6. 饭太硬3线
+http://www.饭太硬.art/tv
+7. 饭太硬5线
+http://fty.888484.xyz/tv
+8. 饭太硬6线
+http://fty.333232.xyz/tv
+9. 嗷呜
+http://www.英格里希嗷呜.top/tv
+10. 王二小
+https://9280.kstore.vip/aiwex.json
