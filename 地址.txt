@@ -1,5 +1,5 @@
 直播源
 自建：
 https://iptv.love88.de5.net/iptv.m3u
-新飞：
+新飞：（AU:qqlive）
 https://mursor.ottiptv.cc/iptv.m3u?userid=1042253795&sign=f2f7bf90fb3d0fc251f690f7efe74e6e152a13583f0451c9e3d78b66dc66b472befc63a3440d43b76f75a9a9472155348f645c42a9ca7b269aff13a86c0fd76be6e00ade04a335&auth_token=40e49de0ff6956e0e32393df73a67e3c
